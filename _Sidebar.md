@@ -2,10 +2,10 @@
 * [Home][home]
 * [Lore][lore]
 * [Gameplay][gameplay]
-* * Controls
-* * Weapons
-* * Abilities
-* * Enemies
+** Controls
+** Weapons
+** Abilities
+** Enemies
 
 
 [home]: https://github.com/helzen/f-ck/wiki/Home
