@@ -1,7 +1,7 @@
 # Contents
-* [Home][home]
-* [Lore][lore]
-* Game Play
+## * [Home][home]
+## * [Lore][lore]
+## * Game Play
   * [Controls][controls]
   * [Weapons][weapons]
   * [Abilities][abilities]
