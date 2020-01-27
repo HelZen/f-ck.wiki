@@ -1,10 +1,10 @@
-# Controls
+## Controls
 
-# Mechanics
+## Mechanics
 
-# Weapons
+## Weapons
 
-# Abilities
+## Abilities
 
-# Enemies
+## Enemies
 
